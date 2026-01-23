@@ -21,4 +21,12 @@
 * [noTunes](https://github.com/tombonez/noTunes) A simple macOS application that will prevent iTunes or Apple Music from launching.
 * [Raycast](https://www.raycast.com/) Your shortcut to everything. A collection of powerful productivity tools all within an extendable launcher. Fast, ergonomic and reliable.
 * [Shottr](https://shottr.cc/) Shottr is a tiny and fast mac screenshot tool with annotations, beautiful backgrounds, scrolling screenshots and S3 upload capabilities.
-
+* [zNotch](https://github.com/zkondor/znotch) zNotch is for toggling (hide/show) your M1/M2 Macbook's notch
+* [RSS Bot - News Notifier](https://apps.apple.com/us/app/rss-bot-news-notifier/id605732865?mt=12) RSS Bot is your perfect companion to keep up to date with all of your RSS feeds in a simple, sleek and friendly manner.
+* [TaskTab](https://fiplab.com/apps/task-tab-for-mac) The Easiest Way to Manage Your Tasks
+* [Fresh Editor](https://getfresh.dev/) A terminal text editor you can just use.
+* [Freeze](https://github.com/charmbracelet/freeze) Generate images of code and terminal output.
+* [jq](https://github.com/josephburnett/jd) JSON diff and patch
+* [lazygit](https://github.com/jesseduffield/lazygit) simple terminal UI for git commands
+* [shellcheck](https://github.com/koalaman/shellcheck) ShellCheck, a static analysis tool for shell scripts
+* [shfmt](https://github.com/patrickvane/shfmt) A shell formatter (sh/bash/mksh)
