@@ -1,7 +1,7 @@
 # Mac Apps
 
 * [AppCleaner](https://freemacsoft.net/appcleaner/) AppCleaner is a small application which allows you to thoroughly uninstall unwanted apps.
-* [DockDoor](https://github.com/ejbills/DockDoor/releases) Alt-tab functionality, plus window management and folder preview.
+* [DockDoor](https://github.com/ejbills/DockDoor/) Window peeking, alt-tab and other enhancements for macOS.
 * [FineTune](https://github.com/ronitsingh10/FineTune) FineTune, a macOS menu bar app to control volume for each app independently, route apps to different output devices, and apply EQ
 * [Hidden Bar](https://github.com/dwarvesf/hidden) An ultra-light MacOS utility that helps hide menu bar icons
 * [ItsyCal](https://www.mowglii.com/itsycal/) Itsycal is a tiny menu bar calendar.
