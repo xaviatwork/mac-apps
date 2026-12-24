@@ -50,6 +50,10 @@
 * [Helix Editor](https://helix-editor.com/) A post-modern text editor. If Neovim is the modern Vim, then Helix is post-modern
 * [micro Editor](https://micro-editor.github.io/) A modern and intuitive terminal-based text editor
 
+## MacOS general
+
+* [macOS defaults list](https://macos-defaults.com/) macOS `defaults` command line interface to manage MacOS application's preferences
+
 ---
 
 * [AltTab](https://alt-tab-macos.netlify.app/) Windows alt-tab on macOS (freemium)
