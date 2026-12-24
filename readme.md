@@ -26,7 +26,7 @@
 * [TaskTab](https://fiplab.com/apps/task-tab-for-mac) The Easiest Way to Manage Your Tasks
 * [Fresh Editor](https://getfresh.dev/) A terminal text editor you can just use.
 * [Freeze](https://github.com/charmbracelet/freeze) Generate images of code and terminal output.
-* [jq](https://github.com/josephburnett/jd) JSON diff and patch
+* [jd](https://github.com/josephburnett/jd) JSON diff and patch
 * [lazygit](https://github.com/jesseduffield/lazygit) simple terminal UI for git commands
 * [shellcheck](https://github.com/koalaman/shellcheck) ShellCheck, a static analysis tool for shell scripts
 * [shfmt](https://github.com/patrickvane/shfmt) A shell formatter (sh/bash/mksh)
