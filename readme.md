@@ -13,6 +13,7 @@
 * [RSS Bot - News Notifier](https://apps.apple.com/us/app/rss-bot-news-notifier/id605732865?mt=12) RSS Bot is your perfect companion to keep up to date with all of your RSS feeds in a simple, sleek and friendly manner.
 * [Shottr](https://shottr.cc/) Shottr is a tiny and fast mac screenshot tool with annotations, beautiful backgrounds, scrolling screenshots and S3 upload capabilities.
 * [TaskTab](https://fiplab.com/apps/task-tab-for-mac) The Easiest Way to Manage Your Tasks
+* [Vorssaint](https://github.com/vorssaint/vorssaint-utils) Free and open-source macOS menu bar toolkit.
 * [zNotch](https://github.com/zkondor/znotch) zNotch is for toggling (hide/show) your M* Macbook's notch
 
 ## CLI
