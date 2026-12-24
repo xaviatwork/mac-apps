@@ -18,17 +18,22 @@
 
 ## CLI
 
+* [Freeze](https://github.com/charmbracelet/freeze) Generate images of code and terminal output.
+* [Glow](https://github.com/charmbracelet/glow) Glow is a terminal based markdown reader designed from the ground up to bring out the beauty—and power—of the CLI.
+* [kind Kubernetes in Docker](https://kind.sigs.k8s.io/) kind is a tool for running local Kubernetes clusters using Docker container “nodes”. kind was primarily designed for testing Kubernetes itself, but may be used for local development or CI.
+
 ### System utilities replacement
 
 * [bat](https://github.com/sharkdp/bat) A cat(1) clone with wings. bat supports syntax highlighting for a large number of programming and markup languages.
 * [fzf](https://junegunn.github.io/fzf/) A command-line fuzzy finder
 * [lsd](https://github.com/lsd-rs/lsd) The next gen ls command
 
-* [Freeze](https://github.com/charmbracelet/freeze) Generate images of code and terminal output.
-* [Glow](https://github.com/charmbracelet/glow) Glow is a terminal based markdown reader designed from the ground up to bring out the beauty—and power—of the CLI.
+### TUI
+
 * [k9s](https://k9scli.io/) Kubernetes CLI To Manage Your Clusters In Style!
-* [kind Kubernetes in Docker](https://kind.sigs.k8s.io/) kind is a tool for running local Kubernetes clusters using Docker container “nodes”. kind was primarily designed for testing Kubernetes itself, but may be used for local development or CI.
 * [lazygit](https://github.com/jesseduffield/lazygit) simple terminal UI for git commands
+
+### Code linter/formatter
 
 * [shellcheck](https://github.com/koalaman/shellcheck) ShellCheck, a static analysis tool for shell scripts
 * [shfmt](https://github.com/patrickvane/shfmt) A shell formatter (sh/bash/mksh)
