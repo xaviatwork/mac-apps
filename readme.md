@@ -7,6 +7,7 @@
 * [ItsyCal](https://www.mowglii.com/itsycal/) Itsycal is a tiny menu bar calendar
 * [KeyboardCleanTool](https://folivora.ai/keyboardcleantool) KeyboardCleanTool is a super simple little tool which blocks all Keyboard and TouchBar input
 * [LICEcap](https://www.cockos.com/licecap/) LICEcap can capture an area of your desktop and save it directly to .GIF
+* [NotFinder](https://github.com/PendelinP/NotFinder) The file manager macOS forgot to ship. Fast, GPU-rendered, open source, and built with Windows switchers in mind. 
 * [noTunes](https://github.com/tombonez/noTunes) A simple macOS application that will prevent iTunes or Apple Music from launching
 * [Raycast](https://www.raycast.com/) Your shortcut to everything. A collection of powerful productivity tools all within an extendable launcher. Fast, ergonomic and reliable
 * [Reactangle](https://rectangleapp.com/) Move and resize windows in macOS using keyboard shortcuts or snap areas
